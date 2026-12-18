@@ -1,0 +1,2 @@
+# Helm helper templates are config, not source code; keep them out of language stats
+*.tpl linguist-detectable=false
